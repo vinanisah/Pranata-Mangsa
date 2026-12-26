@@ -1,0 +1,175 @@
+RUANG MANGSA
+Panduan penggunaan, pengeditan dan publikasi
+23 Desember 2026
+
+1. MEMBUKA WEBSITE
+
+Versi daring publik
+https://ruangmangsa.vinn-6440.chatgpt.site
+
+Siapa saja yang memiliki tautan dapat membukanya tanpa akun ChatGPT.
+Tautan khusus untuk mode Sidang
+https://ruangmangsa.vinn-6440.chatgpt.site/#sidang
+
+Perubahan alamat menyebabkan browser memakai penyimpanan lokal baru.
+Progres dari alamat lama tidak ikut berpindah.
+
+Versi lokal
+• Di Windows, klik kanan ZIP lalu pilih Extract All atau Ekstrak Semua.
+• Buka folder hasil ekstraksi. Klik dua kali Buka-Langsung.html untuk versi satu berkas.
+• Untuk mengedit, gunakan folder web dan buka web/index.html di Chrome atau Edge.
+  Pertahankan nama dan letak semua berkas dalam folder web.
+• Materi, gambar, simulasi dan latihan ada di dalam paket. Tautan rujukan eksternal
+  membutuhkan internet. Pada HP, gunakan tautan daring jika penampil berkas
+  setempat tidak menjalankan JavaScript.
+• Versi satu berkas merupakan salinan saat paket dibuat. Mengubah isi folder web
+  tidak memperbarui Buka-Langsung.html atau versi daring secara otomatis.
+
+2. BELAJAR SELAMA 15 MENIT
+
+Menit 1–4
+Buka Materi dan pilih Hafal lewat empat cerita. Ucapkan empat kelompok nama.
+Di Beranda, buka Linimasa lalu tutup daftar dan coba sebutkan kembali.
+Uji tanggal 21 Juni, 22 Juni, 22 Desember, dan 29 Februari 2028.
+
+Menit 5–9
+Buka Flashcard. Pilih Tanda alam, Tanggal, Urutan, Candra, atau IPA & PETASA.
+Jawab dahulu. Tekan spasi untuk membalik, 1 untuk mengulang, 2 jika sudah hafal.
+Ikon penanda menyimpan mangsa yang ingin dilatih. Tombol Tandai hafal pada
+detail mencatat penguasaan nama secara terpisah dari penguasaan setiap kartu.
+
+Menit 10–15
+Buka Kuis. Pilih tingkat kesulitan atau satu topik khusus. Memilih salah satu
+akan mengembalikan pilihan lainnya ke semua topik atau campuran.
+Coba lima soal, lihat pembahasan, lalu ulangi kesalahan. Pada mode pasangan,
+pilih tanda di kolom kiri lalu nama di kanan. Pada mode urutan, pilih nama
+sesuai posisi yang diminta. Pembahasan menunjukkan pasangan atau urutan benar.
+Skor dihitung dari jumlah benar dibagi jumlah soal, kemudian dikali 100.
+Selesaikan sesi sampai Lihat hasil untuk menyimpan skor.
+
+3. PETASA DAN PERSIAPAN SEMINAR
+
+Kerjakan tiga misi di menu PETASA & IPA. Tuliskan prediksi, strategi, dua bukti,
+keputusan beserta alasan, dan evaluasi. Unduh LKPD untuk menyimpan isian tiga
+misi dalam satu berkas TXT. Berkas bisa dibuka di Notepad maupun Word.
+Jika belum menjawab, unduhan dapat dipakai sebagai lembar kerja kosong.
+
+Latihan lisan
+• Jelaskan mengapa awal Kasa tetap 22 Juni walau waktu solstis dapat berbeda.
+• Tunjukkan dengan laboratorium Bulan mengapa satu siklus fase bukan satu mangsa.
+• Gunakan laboratorium bayangan untuk membedakan transit harian dan zenit.
+• Ubah hujan tanpa mengubah irigasi. Ulangi dengan irigasi berbeda.
+• Bandingkan studi Yogyakarta dan Bonokeling. Jelaskan perbedaan indikatornya.
+
+Buka Materi, lalu Bekal seminar tesis untuk melatih penjelasan orientasi PBL.
+Dalam diskusi, periksa apakah jawaban menyatakan masalah, menunjukkan rencana,
+menggunakan bukti, menelusuri hubungan sebab-akibat dan mengevaluasi keputusan.
+Uraian dinilai sendiri. Contoh ini belum melalui penilaian ahli atau uji efektivitas.
+
+SIMULASI SIDANG TESIS
+
+Pilih menu Sidang, tentukan fokus materi atau Campuran. Ada enam pertanyaan
+untuk setiap topik. Dalam mode Campuran, kamu dapat berlatih hingga 18 pasang
+pertanyaan. Pilih Tanpa batas, 60, 90, atau 120 detik. Tekan Mulai waktu
+ketika siap menjawab pertanyaan utama. Jeda menghentikan hitung mundur.
+Berpindah menu menjeda waktu. Saat waktu habis kamu masih bisa melanjutkan.
+
+Jawab secara lisan atau tulis ringkasan. Tekan Pertanyaan susulan, berikan
+alasan, lalu pilih Lihat pembahasan. Beri satu centang untuk setiap gagasan
+yang benar-benar kamu sampaikan. Tiga poin untuk setiap pasangan pertanyaan.
+Hasil ini merupakan evaluasi mandiri. Browser tidak merekam mikrofon.
+Pilih Latih ulang untuk mengulang pertanyaan yang poinnya belum lengkap.
+
+Saat latihan selesai, pilih Unduh catatan sebelum keluar atau memulai sesi baru.
+Berkas TXT memuat catatan, contoh jawaban, daftar periksa dan acuan.
+Isi jawaban sidang hanya berada di memori tab. Menyegarkan atau menutup
+halaman menghapus isian itu. Ringkasan skor disimpan lokal per peramban.
+Jawaban model merupakan bahan latihan. Sesuaikan dengan data penelitianmu.
+
+4. PROGRES DAN BATAS DATA
+
+Buka Progresku untuk melihat tingkat penguasaan dan lima sesi terbaru.
+Perhitungan per topik mencakup setiap jawaban dari kuis yang selesai, termasuk
+pengulangan. Riwayat internal menyimpan maksimal 30 sesi terakhir.
+Progres disimpan melalui localStorage. Browser, profil, perangkat, alamat web
+dan file lokal yang berbeda bisa memiliki data masing-masing. Tidak ada sinkronisasi.
+Kuis yang sedang berjalan bisa dimulai ulang jika halaman disegarkan. Penyimpanan
+lokal pada alamat file bergantung pada kebijakan browser. Hindari mode privat.
+Unduh LKPD sebelum menghapus data peramban atau menekan Reset progres.
+ZIP berisi aplikasi bersih. Catatan pribadi tidak dipaketkan secara otomatis.
+
+5. EDIT DI GEANY
+
+Buat salinan folder web sebelum mengedit. Di Geany pilih File > Open dan buka
+berkas yang akan diedit. Gunakan Ctrl+F untuk mencari teks, Ctrl+S untuk menyimpan
+dalam UTF-8, kemudian Ctrl+Shift+R di browser untuk memuat ulang web/index.html.
+Jika tampilan menjadi kosong, tekan Ctrl+Z di Geany, simpan, lalu muat ulang.
+
+Peta berkas dalam folder web
+• index.html     Kerangka halaman dan urutan berkas JavaScript.
+• gaya.css       Warna, tata letak, ukuran huruf dan aturan tampilan HP.
+• materi.js      Dua belas baris data mangsa, pengelompokan dan tujuh bab.
+• roda.js        Ilustrasi SVG, tanggal, linimasa, tabel dan beranda.
+• latihan.js     Soal, flashcard, tingkat, pencocokan, urutan dan penilaian.
+• petasa.js      Tiga studi kasus, simulasi, refleksi dan unduhan LKPD.
+• sidang.js      Pertanyaan, susulan, pewaktu dan evaluasi mandiri sidang.
+• aplikasi.js    Navigasi, data tersimpan, dialog, sumber dan aksi tombol.
+• logo.svg       Lambang Ruang Mangsa.
+• sawah.webp     Panorama utama. Versi PNG ada di folder ilustrasi-asli.
+• musim.webp     Empat ilustrasi dalam susunan 2 × 2. Gunakan susunan yang sama.
+• TTF dan lisensi-font.txt     Huruf DM Sans dan Fraunces berikut lisensinya.
+
+Latihan pertama
+1. Cari "Kenali 12 mangsa" di roda.js dan ganti deskripsi dengan kalimatmu.
+2. Di gaya.css cari --green: dan ubah #11604c menjadi #17597a.
+3. Simpan kedua berkas. Buka web/index.html dan periksa tombol, judul dan roda.
+4. Di materi.js coba ubah kalimat deskripsi tanpa mengubah tanda pemisah |.
+   Tanggal awal memakai format bulan-tanggal. Jika mengubah periode, periksa
+   kembali juga kolom durasi, sumber, soal, dan perhitungan tahun kabisat.
+5. Di latihan.js cari const science. Tiap soal berisi tujuh teks, berurutan
+   dari pertanyaan, kunci, tiga pengecoh, pembahasan dan acuan. Kolom jawaban
+   benar selalu di posisi pertama setelah pertanyaan. Posisi di layar diacak.
+   Tambahkan soal di akhir agar nomor kartu lama tidak bergeser. Sesuaikan juga
+   jumlah pada skrip uji jika bank soal berubah.
+
+Saat meminta bantuan AI lain, kirim folder web dalam ZIP dan uraikan perubahan
+spesifik. Contoh permintaan yang bisa dipakai
+"Gunakan kode Ruang Mangsa ini. Pertahankan data BRIN, penyimpanan progres,
+kompatibilitas file lokal dan seluruh menu. Ubah bagian yang saya sebutkan.
+Berikan kembali semua file web yang siap dibuka, dengan komentar Indonesia."
+
+6. PUBLIKASI DAN PEMBARUAN
+
+Tautan publik di bagian awal sudah tersedia. Untuk merevisi alamat itu, buka
+kembali proyek Ruang Mangsa yang sama di ChatGPT dan minta perbarui versi
+web dari folder hasil edit. Jangan membuat proyek baru jika ingin tautan tetap.
+
+Untuk membuat tautan terpisah di hosting statis, misalnya Netlify, siapkan
+folder web yang sudah diuji. Masuk ke akun hosting, lalu gunakan unggahan
+manual dengan menyeret folder web ke area unggahan. Pastikan index.html
+langsung berada di tingkat teratas folder tersebut. Jangan unggah ZIP backup
+ini sebagai direktori publik karena memuat panduan dan berkas uji juga.
+Untuk memperbarui alamat di hosting lain, pilih proyek yang sudah dibuat pada
+hosting itu dan gunakan fitur penerbitan ulang. Periksa alamat serta izin
+akses pada laptop dan HP sebelum membagikan kepada orang lain.
+Dokumentasi
+https://docs.netlify.com/manage/projects/add-new-project/
+https://docs.netlify.com/api-and-cli-guides/cli-guides/get-started-with-cli/
+
+7. REFERENSI DAN PENGUJIAN
+
+Daftar rujukan lengkap ada di Sumber & catatan ilmiah pada bagian bawah halaman.
+Buku utama adalah Pranata Mangsa dalam Tinjauan Sains (Handayani dkk., 2023)
+dan Ilmu Pengetahuan Alam untuk SMP/MTs Kelas VII, Bab VII (Inabuy dkk., 2023).
+Materi adaptasi buku BRIN mengikuti CC BY-NC-SA 4.0. Pertahankan atribusi,
+ketentuan nonkomersial dan berbagi serupa dalam penggunaan ulang yang relevan.
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+Ilustrasi dibuat khusus sebagai pendamping. Roda dihitung dari tanggal, bukan
+dihasilkan dari ilustrasi. Data panen dan neraca air dalam misi adalah contoh
+fiktif. Gunakan pengamatan lapangan dan informasi BMKG untuk kondisi aktual.
+
+Uji opsional bagi editor yang sudah memiliki Node.js modern
+Buka terminal di direktori hasil ekstraksi lalu jalankan
+node Uji-Logika.cjs
+Pengujian menggunakan data tersimpan tiruan dan tidak menghapus progres pribadi.
+Setelah mengedit tampilan, tetap periksa langsung di layar kecil dan besar.
