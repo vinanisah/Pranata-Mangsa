@@ -19,7 +19,7 @@ function save(){try{localStorage.setItem('mangsa2026',JSON.stringify(db))}catch{
 
 function toggle(key,id,on=!db[key].includes(id)){db[key]=db[key].filter(v=>v!==id);if(on)db[key].push(id);save()}
 // Nama setelah tanda pagar menjadi alamat halaman.
-const menu={beranda:'Beranda',materi:'Materi',flashcard:'Flashcard',kuis:'Kuis',petasa:'PETASA & IPA',sidang:'Sidang'}
+const menu={beranda:'Beranda',kalender:'Kalender',catatan:'Catatan',materi:'Materi',flashcard:'Flashcard',kuis:'Kuis',petasa:'PETASA & IPA',sidang:'Sidang'}
 let page='beranda',filter=-1,search=''
 const dialog=$('dialog')
 
@@ -80,7 +80,7 @@ function progress(){
 // Menu memakai hash supaya file HTML juga dapat dibuka langsung dari komputer.
 
 function render(top=false){
- $('#main').innerHTML=({beranda:home,materi:materials,flashcard:cards,kuis:quiz,petasa,sidang})[page]()
+ $('#main').innerHTML=({beranda:home,kalender:calendar,catatan:personalNotes,materi:materials,flashcard:cards,kuis:quiz,petasa,sidang})[page]()
  if(top)window.scrollTo(0,0)
 }
 
@@ -106,6 +106,8 @@ function sector(i){
 // Setiap tombol data-do dipasangkan ke satu aksi di sini.
 
 function act(a,v,el){
+ if(a.startsWith('cal')&&a!=='catalog')return calendarAction(a,v,el)
+ if(a==='personalExport')return personalExport()
  if(a.startsWith('viva'))return vivaAction(a,+v)
  let n=+v
  switch(a){
@@ -115,7 +117,7 @@ function act(a,v,el){
  case 'progress':progress();break
  case 'saved':openBox('Mangsa tersimpan',db.saved.length?`<div class="answers">${db.saved.map(i=>btn(N[i]+' · '+M[i][3],'detail',i,'line')).join('')}</div><div class="mt">${btn('Latih dengan flashcard','train',3)}</div>`:notice('Pilih ikon penanda pada gambar mangsa untuk menyimpannya di sini.')+btn('Pilih mangsa','catalog'));break
  case 'catalog':search='';filter=-1;go('materi');break
- case 'confirm':openBox('Reset progres?',notice('Semua penanda, catatan misi, kartu hafalan dan skor di peramban ini akan dihapus. Tindakan ini tidak dapat dibatalkan.')+'<div class="row">'+btn('Batal','progress')+btn('Hapus seluruh progres','reset','','line')+'</div>');break
+ case 'confirm':openBox('Reset progres?',notice('Semua penanda, catatan pribadi, catatan misi, kartu hafalan dan skor di peramban ini akan dihapus. Tindakan ini tidak dapat dibatalkan.')+'<div class="row">'+btn('Batal','progress')+btn('Hapus seluruh progres','reset','','line')+'</div>');break
  case 'reset':viva=null;db=empty();save();mission=-1;game=null;category=1;statusCard=0;newDeck();dialog.close();render();break
  case 'help':openBox('Cara membaca kalender',`<p>Mulai dari Kasa di atas, lalu ikuti arah jarum jam. Lebar irisan sebanding dengan jumlah hari. Kalender memiliki 365 hari atau 366 jika mencakup 29 Februari.</p>${S.map((s,g)=>`<div class="note g${g}"><b>${s} · ${musim[g]}</b><br>${N.slice(g*3,g*3+3).join(' · ')}</div>`).join('')}<p>Warna menunjukkan empat musim pertanian. Tanda alam tradisional bisa berbeda dari kondisi hari ini.</p>${cite('BRIN hlm. 31–45')}`);break
  // Kalender dan materi
@@ -174,6 +176,7 @@ document.addEventListener('click',e=>{
 // Peristiwa input memproses perubahan ketika penggeser bergerak atau teks diketik.
 document.addEventListener('input',e=>{
  let t=e.target
+ if(t.dataset.personal!==undefined){personalInput(t);return}
  if(t.dataset.viva&&viva){here()[t.dataset.viva]=t.value;return}
  if(t.id==='rainValue'||t.id==='irrigation'){
   rainValue=+$('#rainValue').value;irrigation=+$('#irrigation').value
@@ -187,6 +190,7 @@ document.addEventListener('input',e=>{
 })
 document.addEventListener('change',e=>{
  let t=e.target,n=+t.value
+ if(t.id==='rmDate'){if(t.value&&t.checkValidity()){calDate=t.value;calFilter=-1;render()}return}
  if(t.id==='vivaTopic'){focusTopic=n;vivaCount=Math.min(vivaCount,vivaList().length);render();return}
  if(t.id==='vivaTime'){duration=[0,60,90,120][n];return}
  if(t.dataset.check!==undefined&&viva){here().checks[+t.dataset.check]=t.checked;$('#selfScore').textContent=here().checks.filter(Boolean).length+'/3 poin';return}
