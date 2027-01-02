@@ -87,7 +87,8 @@ function timeline(){
 }
 
 function home(){
- return `<section class="hero"><div>${label('Kalender musim Jawa','grain')}<h1>Pranata Mangsa</h1><p>Kenali 12 mangsa, baca tanda-tanda alam, dan temukan kaitannya dengan sains.</p><div class="row">${link('Mulai belajar','materi','book')}${link('Main flashcard','flashcard','cards','paper')}</div></div></section>
+ return `<section class="hero"><div>${label('Kalender musim Jawa','grain')}<h1>Pranata Mangsa</h1><p>Ruang belajar pribadimu untuk mendalami 12 mangsa, etnoastronomi, dan persiapan tesis.</p><div class="row">${link('Mulai belajar','materi','book')}${link('Main flashcard','flashcard','cards','paper')}</div></div></section>
+ ${personalOverview()}
  <section id="explore"><div class="section row between"><div><div class="row"><h2>${['Roda Mangsa','Linimasa Mangsa','Tabel Mangsa'][mode]}</h2>${btn('','help','','plain','info','Cara membaca kalender')}</div><p>Pilih mangsa untuk mengenali ciri dan waktunya.</p></div>
  <div class="row controls"><div class="seg">${['Roda','Linimasa','Tabel'].map((n,i)=>btn(n,'mode',i,i===mode?'active':'',['wheel','time','table'][i])).join('')}</div>${btn(chosen?fmt(Date.parse(chosen)):'Cek tanggal','date','','line','cal')}</div></div>
  ${mode===0?`<div class="diagram"><div>${wheel()}<div class="fine center">22 Juni ${year} – 21 Juni ${year+1} · ${cite('BRIN hlm. 31–45')}</div></div><div id="brief" aria-live="polite">${card(selected)}</div></div>`:mode===1?timeline():table(['Mangsa','Musim','Tanggal','Durasi','Kunci hafalan'],M.map((m,i)=>[btn(pad(i+1)+' · '+N[i],'detail',i,'plain'),S[G(i)],period(i,year),dur(i,year)+' hari',m[3]]))}
