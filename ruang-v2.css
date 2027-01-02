@@ -51,3 +51,73 @@
 header nav{min-width:0;gap:clamp(10px,1.5vw,22px);overflow-x:auto;scrollbar-width:thin;justify-content:flex-start;padding:4px 2px 8px}
 header nav a{flex:0 0 auto;font-size:.88rem;letter-spacing:normal}
 @media(max-width:1100px){header .wrap{flex-wrap:wrap;height:auto;padding-top:10px;gap:6px}header nav{order:3;width:100%;height:44px;gap:18px}html{scroll-padding-top:125px}}
+
+/* Kalender tahunan — satu lembar, 3 x 4, tanpa kartu besar per tanggal. */
+.rm-view-switch{margin:18px 0 12px}
+.rm-annual-sheet{max-width:940px;margin:0 auto 24px;padding:clamp(14px,3vw,34px);background:#fff;color:#243c32;border-radius:12px}
+.rm-a-title{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;border-bottom:2px solid #487c68;padding-bottom:12px}
+.rm-a-title h1{font-size:clamp(1.4rem,3vw,2.2rem);line-height:1.15;margin:6px 0;color:#224b3a}
+.rm-a-title h1 span{white-space:nowrap}
+.rm-a-title p{margin:4px 0;font-size:.82rem}
+.rm-a-controls{flex-wrap:wrap;gap:5px}
+.rm-a-controls .btn{padding:6px 10px;min-height:36px}
+.rm-a-selection{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:14px 0;font-size:.8rem}
+.rm-a-selection input{width:auto;max-width:100%;min-height:34px;padding:3px 7px}
+.rm-a-current{display:inline-flex;align-items:center;gap:5px}
+.rm-a-current i,.rm-a-monthkey i,.rm-a-key i{display:inline-block;background:var(--mangsa);border:1px solid #253d3330;border-radius:3px;flex:none}
+.rm-a-current i{width:14px;height:14px}
+.rm-a-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 24px}
+.rm-a-month{min-width:0;padding:0;margin:0;border:0}
+.rm-a-month h3{font-size:1rem;font-family:DM,system-ui,sans-serif;font-weight:700;margin:0 0 4px;padding-bottom:4px;border-bottom:2px solid #80ad99;color:#264d3e}
+.rm-a-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px;align-items:center}
+.rm-a-week{text-align:center;color:#62776e;font-size:.68rem;font-weight:700;line-height:1.7}
+.rm-a-day,.rm-a-blank{min-width:0;height:clamp(20px,3.1vw,28px)}
+.rm-a-day{display:flex;align-items:center;justify-content:center;background:var(--mangsa);border:0;border-radius:2px;color:#25352e;font:600 .8rem/1 DM,system-ui,sans-serif;padding:0;cursor:pointer}
+.rm-a-day.is-selected{outline:2px solid #174b36;outline-offset:-2px}
+.rm-a-day.is-today{box-shadow:inset 0 0 0 1px white,inset 0 0 0 2px #174b36}
+.rm-a-day.is-muted{background:#f0f1ed;color:#798079}
+.rm-a-day:hover{filter:brightness(.9)}
+.rm-a-monthkey{min-height:28px;display:flex;gap:4px 8px;flex-wrap:wrap;align-content:start;margin-top:6px;font-size:.62rem}
+.rm-a-monthkey span{display:inline-flex;align-items:center;gap:3px}
+.rm-a-monthkey i{width:9px;height:9px}
+.rm-a-legendhead{display:flex;align-items:center;justify-content:space-between;gap:8px;border-top:1px solid #abc6b8;padding-top:12px;margin-top:18px}
+.rm-a-legendhead h2{font-size:1rem;margin:0}
+.rm-a-legend{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px 12px;margin-top:8px}
+.rm-a-key{display:flex;align-items:center;gap:6px;text-align:left;min-width:0;padding:5px 3px;background:none;border:0;border-radius:4px;color:#234536}
+.rm-a-key i{width:15px;height:23px}
+.rm-a-key span{display:grid;gap:2px;min-width:0}
+.rm-a-key b{font-size:.75rem}
+.rm-a-key small{font-size:.65rem;font-weight:400;line-height:1.25}
+.rm-a-key.is-selected{outline:1px solid #285d43}
+.rm-a-help{margin:12px 0 0;font-size:.72rem}
+@media(max-width:620px){
+.rm-annual-sheet{padding:12px 8px}
+.rm-a-grid{gap:12px 6px}
+.rm-a-month h3{font-size:.72rem}
+.rm-a-days{gap:1px}
+.rm-a-week{font-size:.52rem}
+.rm-a-day,.rm-a-blank{height:17px}
+.rm-a-day{font-size:.62rem}
+.rm-a-monthkey{font-size:.52rem;gap:2px 4px;min-height:24px}
+.rm-a-monthkey i{width:6px;height:6px}
+.rm-a-legend{gap:4px}
+.rm-a-key{gap:3px}
+.rm-a-key i{width:9px;height:18px}
+.rm-a-key b{font-size:.65rem}
+.rm-a-key small{font-size:.55rem}
+}
+@media print{
+@page{size:A4 portrait;margin:10mm}
+body:has(.rm-annual-sheet) header,body:has(.rm-annual-sheet) footer,body:has(.rm-annual-sheet) dialog,.rm-view-switch,.rm-a-controls,.rm-a-selection,.rm-a-legendhead button,.rm-a-help button{display:none!important}
+body:has(.rm-annual-sheet){background:#fff!important}
+body:has(.rm-annual-sheet) main{margin:0!important;padding:0!important;width:100%!important;max-width:none!important}
+.rm-annual-sheet{padding:0;margin:0;width:100%;max-width:none;border:0;box-shadow:none;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.rm-a-grid{gap:12px 20px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.rm-a-month{break-inside:avoid}
+.rm-a-day,.rm-a-blank{height:20px}
+.rm-a-day.is-muted{background:var(--mangsa);color:#25352e}
+.rm-a-day.is-selected,.rm-a-key.is-selected{outline:none}
+.rm-a-day.is-today{box-shadow:none}
+.rm-a-title h1{font-size:22px}
+.rm-a-legend{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
