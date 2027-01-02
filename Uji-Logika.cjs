@@ -1,8 +1,8 @@
 // Jalankan dari direktori berkas ini dengan perintah node Uji-Logika.cjs
 // Berkas uji menggunakan penyimpanan tiruan dan tidak mengubah progres asli.
 const fs=require('node:fs'), path=require('node:path'), vm=require('node:vm'), assert=require('node:assert/strict')
-const folder=fs.existsSync(path.join(__dirname,'web'))?'web':'ruang-mangsa/dist'
-const source=['materi','roda','latihan','petasa','sidang','aplikasi'].map(n=>fs.readFileSync(path.join(__dirname,folder,n+'.js'),'utf8')).join('\n')
+const folder=fs.existsSync(path.join(__dirname,'web'))?'web':fs.existsSync(path.join(__dirname,'materi.js'))?'.':'ruang-mangsa/dist'
+const source=['materi','roda','latihan','petasa','sidang','kalender','aplikasi'].map(n=>fs.readFileSync(path.join(__dirname,folder,n+'.js'),'utf8')).join('\n')
 const store={}, dom={}, listeners={}
 const elem=()=>({innerHTML:'',showModal(){this.open=true},close(){this.open=false},scrollIntoView(){},checkValidity(){return true},focus(){},click(){}})
 const document={querySelector:s=>dom[s]??=elem(),querySelectorAll:()=>[],addEventListener:(t,f)=>listeners[t]=f,createElement:elem}
@@ -29,6 +29,15 @@ for(let id of Object.keys(menu)){location.hash='#'+id;route();assert($('#main').
 for(let i=0;i<12;i++){selected=i;assert(home().includes(M[i][4]));detail(i);assert(dialog.innerHTML.includes(M[i][6]));toggle('saved',i)}
 for(let i=0;i<3;i++){mode=i;assert(N.every(name=>home().includes(name)))}
 for(let i=0;i<lessons.length;i++){lesson(i);assert(dialog.innerHTML.includes(lessons[i][3][0]))}
+for(let y of [1900,2000,2027,2028,2100]){
+ let counts=Array(12).fill(0),days=0
+ for(let m=0;m<12;m++){let html=calendarMonth(y,m);assert.equal((html.match(/data-do="calDay"/g)||[]).length,calLength(y,m));for(let d=1;d<=calLength(y,m);d++){let t=calISO(y,m,d),c=calInfo(t);assert(c.day>=1&&c.day<=c.total);assert.equal(c.i,locate(t)[0]);counts[c.i]++;days++}}
+ assert.equal(days,365+Number(calLength(y,1)===29));assert.equal(counts[7],calLength(y,1)-2);assert.equal(counts[0],41)
+}
+assert.equal(calInfo('2027-06-22').day,1);assert.equal(calInfo('2027-08-01').day,41);assert.equal(calInfo('2027-08-02').day,1);assert.equal(calInfo('2028-02-29').day,27)
+calDate='2028-02-29';calendarAction('calYear',1);assert.equal(calDate,'2029-02-28')
+personalInput({dataset:{personal:'konsep'},value:'<catatan>'});assert(personalNotes().includes('&lt;catatan&gt;'));assert.equal(JSON.parse(localStorage.getItem('mangsa2026')).personal.konsep,'<catatan>')
+console.log('Kalender berwarna, tahun kabisat, batas mangsa dan catatan pribadi lulus')
 console.log('Navigasi, 12 detail, 3 tampilan dan 7 materi lulus')
 assert.equal(bank.length,64);assert.equal(new Set(bank.map(k=>k.q)).size,64)
 for(let l=0;l<=3;l++){level=l;assert.equal(pool().length,[64,24,24,16][l])}
